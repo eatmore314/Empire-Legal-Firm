@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Empire Legal Group</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Empire Legal Group</h1>
+      <p>Your justice, our priority.</p>
+    </div>
+  </header>
+
+  <section class="services">
+    <div class="container">
+      <h2>Our Legal Services</h2>
+      <ul>
+        <li>Family Law</li>
+        <li>Criminal Defense</li>
+        <li>Real Estate Law</li>
+        <li>Business Law</li>
+        <li>Estate Planning</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="form-section">
+    <div class="container">
+      <h2>Contact Us</h2>
+      <form>
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea placeholder="How can we help you?" required></textarea>
+        <button type="submit">Send Inquiry</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="chatbot">
+    <div class="container">
+      <h2>Ask Our Legal Assistant</h2>
+      <!-- Paste your Chatbase embed code below -->
+      <div id="chatbot-container">
+        <script>
+            (function(){if(!window.chatbase||window.chatbase("getState")!=="initialized"){window.chatbase=(...arguments)=>{if(!window.chatbase.q){window.chatbase.q=[]}window.chatbase.q.push(arguments)};window.chatbase=new Proxy(window.chatbase,{get(target,prop){if(prop==="q"){return target.q}return(...args)=>target(prop,...args)}})}const onLoad=function(){const script=document.createElement("script");script.src="https://www.chatbase.co/embed.min.js";script.id="la4mfdB-SLF79QOZHSc76";script.domain="www.chatbase.co";document.body.appendChild(script)};if(document.readyState==="complete"){onLoad()}else{window.addEventListener("load",onLoad)}})();
+            </script>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Empire Legal Group. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
